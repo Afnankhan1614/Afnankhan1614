@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Afnan Khan 👋
 
-<!--
-**Afnankhan1614/Afnankhan1614** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+Aspiring Data Analyst passionate about transforming raw data into meaningful insights and interactive dashboards.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- Power BI
+- SQL
+- Excel
+- Power Query
+- DAX
+- Data Visualization
+- Dashboard Design
+
+## Projects
+
+### Amazon Sales Dashboard
+- Interactive Power BI Dashboard
+- KPI Cards and Slicers
+- Sales Trend Analysis
+- Business Performance Insights
+
+🔗 Check out my repositories for more projects.
+
+## Currently Learning
+
+- Advanced SQL
+- Data Analytics
+- Business Intelligence
+- Data Storytelling
+
+## Connect With Me
+
+GitHub: @Afnankhan1614
+
+---
+⭐ Always learning and building new data projects.
